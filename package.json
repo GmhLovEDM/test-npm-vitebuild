@@ -1,0 +1,46 @@
+{
+  "name": "@gmhlovedm/test-npm-vitebuild",
+  "publishConfig": {
+    "access": "restricted"
+  },
+  "version": "1.0.0",
+  "type": "module",
+  "files": [
+    "src",
+    "dist"
+  ],
+  "main": "./src/index.ts",
+  "module": "./src/index.ts",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./src/index.ts",
+      "require": "./src/index.ts"
+    },
+    "./*": "./src/*"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "type-check": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.24.0",
+  "peerDependencies": {
+    "vue": "^3.0.0",
+    "@dcloudio/uni-app": "*"
+  },
+  "devDependencies": {
+    "vite-plugin-dts": "^2.0.0",
+    "@types/node": "^24.10.1",
+    "typescript": "^5.9.3",
+    "vite": "^6.0.0",
+    "vue": "^3.3.4",
+    "vue-tsc": "^2.0.0",
+    "@vitejs/plugin-vue": "^4.0.0"
+  }
+}
